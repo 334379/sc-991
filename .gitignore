@@ -4,6 +4,14 @@ dist/
 artifacts/
 screenshots/
 .grok/
+apk-www/
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/keystore.properties
+android/*.keystore
 *.log
 .env
 .env.*

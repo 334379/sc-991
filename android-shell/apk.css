@@ -1,0 +1,21 @@
+html,
+body,
+#app {
+  height: 100%;
+  background: #241f1c;
+}
+
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.desk {
+  min-height: 100%;
+  padding-top: 8px;
+  padding-bottom: 10px;
+}
+
+.device {
+  height: min(940px, calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 20px));
+}
